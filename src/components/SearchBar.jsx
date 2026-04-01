@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useDispatch } from "react-redux";
-import { setActionTab, setQuery } from "../redux/features/searchSlice";
+import { setQuery } from "../redux/features/searchSlice";
 
 const SearchBar = () => {
   const [text, setText] = useState("cat");
@@ -10,7 +10,6 @@ const SearchBar = () => {
   const submitHandler = (e) => {
     e.preventDefault();
     dispatch(setQuery(text));
-    // dispatch(setActionTab())
     setText("");
   };
 

@@ -7,7 +7,7 @@ const Tabs = () => {
 
   const dispatch = useDispatch();
 
- const activeTab =  useSelector((state) => state.search.activeTab);
+  const activeTab = useSelector((state) => state.search.activeTab);
 
   return (
     <div className=" flex gap-10 p-10">
@@ -17,8 +17,8 @@ const Tabs = () => {
             onClick={() => {
               dispatch(setActionTab(elem));
             }}
-            className="bg-gray-700 px-5 py-2 cursor-pointer active:scale-95 rounded-xl uppercase "
-            key={idx}
+            className={`${activeTab == elem ? "bg-blue-700" : "bg-gray-700"}  px-5 py-2 cursor-pointer active:scale-95 rounded-xl uppercase `}
+            key={idx} 
           >
             {elem}
           </button>

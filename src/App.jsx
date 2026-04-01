@@ -1,6 +1,6 @@
-import React from "react";
 // cspell: disable-next-line
 import { fetchGifs, fetchPhotos, fetchVideos } from "./api/mediaApi";
+import ResultGrid from "./components/ResultGrid";
 import SearchBar from "./components/SearchBar";
 import Tabs from "./components/Tabs";
 
@@ -9,6 +9,7 @@ const App = () => {
     <div className="h-screen w-full bg-gray-950 text-white">
       <SearchBar />
       <Tabs />
+      <ResultGrid />
 
       {/* <button
         className="ml-10 bg-gray-700 h-10 w-25 rounded-xl active:scale-95 cursor-pointer "
