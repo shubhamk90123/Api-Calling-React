@@ -3,7 +3,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { setActionTab } from "../redux/features/searchSlice";
 
 const Tabs = () => {
-  const tabs = ["photo", "videos", "GIF"];
+  const tabs = ["photos", "videos", "gif"];
 
   const dispatch = useDispatch();
 
@@ -18,7 +18,7 @@ const Tabs = () => {
               dispatch(setActionTab(elem));
             }}
             className={`${activeTab == elem ? "bg-blue-700" : "bg-gray-700"}  px-5 py-2 cursor-pointer active:scale-95 rounded-xl uppercase `}
-            key={idx} 
+            key={idx}
           >
             {elem}
           </button>

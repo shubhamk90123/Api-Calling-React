@@ -31,10 +31,16 @@ const searchSlice = createSlice({
     clearResult(state) {
       state.results = [];
     },
-  }, 
+  },
 });
 
-export const { setQuery, setActionTab, setResults, setLoading, setError,clearResult } =
-  searchSlice.actions;
+export const {
+  setQuery,
+  setActionTab,
+  setResults,
+  setLoading,
+  setError,
+  clearResult,
+} = searchSlice.actions;
 
 export default searchSlice.reducer;
