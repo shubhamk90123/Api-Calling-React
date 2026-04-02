@@ -22,7 +22,7 @@ const collectionSlice = createSlice({
       state.items = state.items.filter((item) => item.id !== action.payload);
       localStorage.setItem("collection", JSON.stringify(state.items));
     },
-    clearCollection: (state, action) => {
+    clearCollection: (state) => {
       state.items = [];
       localStorage.removeItem("collection");
     },
@@ -35,7 +35,7 @@ const collectionSlice = createSlice({
         pauseOnHover: false,
         draggable: true,
         theme: "dark",
-        transition: Bounce,
+       
       });
     },
     removeToast: () => {
@@ -47,7 +47,7 @@ const collectionSlice = createSlice({
         pauseOnHover: false,
         draggable: true,
         theme: "dark",
-        transition: Bounce,
+      
       });
     },
   },
