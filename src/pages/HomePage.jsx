@@ -1,13 +1,22 @@
+import { useSelector } from "react-redux";
 import ResultGrid from "../components/ResultGrid";
 import SearchBar from "../components/SearchBar";
 import Tabs from "../components/Tabs";
 
 const homePage = () => {
+  const { query } = useSelector((store) => store.search);
+
   return (
-    <div>
+    <div className="  h-full w-full bg-black overflow-auto">
       <SearchBar />
-      <Tabs />
-      <ResultGrid />
+      {query != "" ? (
+        <div>
+          {" "}
+          <Tabs /> <ResultGrid />{" "}
+        </div>
+      ) : (
+        ""
+      )}
     </div>
   );
 };
