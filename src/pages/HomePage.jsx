@@ -3,7 +3,7 @@ import ResultGrid from "../components/ResultGrid";
 import SearchBar from "../components/SearchBar";
 import Tabs from "../components/Tabs";
 
-const homePage = () => {
+const HomePage = () => {
   const { query } = useSelector((store) => store.search);
 
   return (
@@ -21,4 +21,4 @@ const homePage = () => {
   );
 };
 
-export default homePage;
+export default HomePage;
